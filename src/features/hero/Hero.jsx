@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom';
 import { getProfile } from '../../shared/services/profileService';
-import cvUrl from '../../../CV Dian Fatonah.pdf';
 
 export default function Hero() {
   const profile = getProfile();
@@ -32,13 +31,6 @@ export default function Hero() {
             <Link to="/portfolio" className="rounded-xl border border-primary bg-primary px-6 py-3 text-sm font-semibold text-white shadow-md shadow-primary/15 transition duration-200 hover:-translate-y-0.5 hover:bg-primary-dark">
               Lihat Portfolio
             </Link>
-            <a
-              href={cvUrl}
-              download="CV Dian Fatonah.pdf"
-              className="rounded-xl border border-border bg-white/90 px-6 py-3 text-sm font-semibold text-text-primary shadow-sm transition duration-200 hover:-translate-y-0.5 hover:border-primary hover:text-primary"
-            >
-              Download CV
-            </a>
           </div>
         </div>
         <div className="relative mx-auto w-full max-w-[420px]">
