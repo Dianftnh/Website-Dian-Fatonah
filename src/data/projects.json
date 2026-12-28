@@ -1,11 +1,103 @@
 [
   {
+    "id": "monitoring-analisis-biaya-produksi-lahan",
+    "slug": "monitoring-analisis-biaya-produksi-lahan",
+    "title": "Monitoring & Analisis Biaya Produksi Lahan (Studi Kasus Anonim)",
+    "homeTitle": "Monitoring & Analisis Biaya Produksi Lahan",
+    "subtitle": "Validasi Data Produksi, Perbandingan Realisasi vs Target, dan Dashboard Pelaporan Mingguan",
+    "category": "Data & Operasional",
+    "filterCategory": "Data Analytics",
+    "featured": true,
+    "thumbnail": "portfolio/land-production-cost-169.svg",
+    "gallery": [
+      "portfolio/land-production-cost-169.svg"
+    ],
+    "shortDescription": "Studi kasus anonim: validasi 672 baris data di 73 blok lahan, analisis realisasi vs target, identifikasi gap efisiensi, dan dashboard pelaporan mingguan.",
+    "description": "Studi kasus teranonimisasi dari pengalaman analisis data operasional di bidang optimasi lahan. Pekerjaan berfokus pada validasi dan pembersihan 672 baris data produksi di 73 blok lahan, evaluasi biaya serta perbandingan realisasi terhadap target, hingga penyusunan dashboard monitoring dan laporan mingguan manajemen tanpa menampilkan angka internal yang bersifat rahasia.",
+    "technologies": [
+      "Microsoft Excel",
+      "Data Cleaning & Validation",
+      "KPI & Cost Analysis",
+      "Dashboard & Reporting",
+      "Management Presentation",
+      "AI-Assisted Workflow"
+    ],
+    "softSkills": [
+      "Berpikir Analitis",
+      "Ketelitian",
+      "Pemecahan Masalah",
+      "Komunikasi Lintas Tim"
+    ],
+    "role": "Mengumpulkan dan memvalidasi data produksi, menganalisis realisasi vs target produksi dan biaya, membangun dashboard monitoring interaktif, serta menyusun laporan mingguan dan rekomendasi berbasis data.",
+    "links": [],
+    "concept": {
+      "latarBelakang": "Data produksi dan biaya operasional tersebar di banyak blok lahan sehingga perlu divalidasi dan dirangkum agar tim dapat memantau produktivitas dan ketidakefisienan secara cepat.",
+      "tujuan": "Menyajikan gambaran objektif atas realisasi produksi dan biaya terhadap target di setiap blok lahan, sekaligus mempercepat alur pelaporan mingguan manajemen.",
+      "pendekatan": "Melakukan validasi dan pembersihan 672 baris data produksi yang mencakup 73 blok lahan, menyelaraskan struktur data berdasarkan luas lahan, membandingkan realisasi vs target produksi dan biaya, lalu merangkum temuan dalam dashboard monitoring interaktif dan template presentasi mingguan.",
+      "wawasanUtama": [
+        "Membersihkan dan memvalidasi 672 baris data produksi di 73 blok lahan sebagai dasar analisis produktivitas per luas lahan.",
+        "Membandingkan realisasi produksi dan biaya terhadap target untuk mengidentifikasi tren, kendala lapangan, dan potensi gap efisiensi.",
+        "Menyusun dashboard monitoring interaktif agar pemantauan mingguan lebih ringkas dan mudah dibaca pimpinan.",
+        "Membangun alur penyusunan presentasi PowerPoint berbasis AI untuk mempercepat persiapan laporan mingguan manajemen.",
+        "Catatan privasi: seluruh uraian disajikan secara anonim tanpa memuat nilai nominal biaya, target internal, maupun data rahasia perusahaan."
+      ],
+      "hasil": "Menghasilkan dataset operasional yang lebih tervalidasi, alur pelaporan mingguan yang terstruktur, serta rekomendasi berbasis data untuk mendukung proyek improvement efisiensi lahan dan proses produksi.",
+      "pembelajaran": "Kualitas keputusan operasional sangat bergantung pada validasi data sejak awal dan penyajian laporan yang ringkas, konsisten, serta menjaga kerahasiaan informasi perusahaan."
+    }
+  },
+  {
+    "id": "tata-kelola-pelaporan-csr-ratu-siger",
+    "slug": "tata-kelola-pelaporan-csr-ratu-siger",
+    "title": "Tata Kelola, Tracker & Pelaporan Program CSR RATU SIGER",
+    "homeTitle": "Tata Kelola & Pelaporan Program CSR RATU SIGER",
+    "subtitle": "Administrasi Lintas 4 Fase, Koordinasi Stakeholder 3 Desa Binaan, dan Monitoring Berbasis Excel",
+    "category": "Administrasi & CSR",
+    "filterCategory": "Administrasi & CSR",
+    "featured": true,
+    "thumbnail": "portfolio/csr-ratu-siger-169.svg",
+    "gallery": [
+      "portfolio/csr-ratu-siger-169.svg"
+    ],
+    "shortDescription": "Tata kelola administrasi program CSR berdurasi 2 bulan di 3 desa binaan: paket dokumen 4 fase (ToR, presensi, BAST, LPJ) dan 2 tracker Excel.",
+    "description": "Studi kasus administrasi dan pengelolaan program pemberdayaan masyarakat CSR RATU SIGER (kolaborasi Komunitas Potensial.id x PT Raharja Energi Cepu Tbk) berdurasi 2 bulan di 3 desa binaan. Cakupan pekerjaan meliputi tata kelola dokumen lintas 4 fase, koordinasi stakeholder internal dan eksternal, serta pemantauan progres kegiatan menggunakan 2 tracker Excel.",
+    "technologies": [
+      "Microsoft Excel (Tracker)",
+      "Microsoft Office (Word, PowerPoint)",
+      "Tata Kelola Dokumen (ToR, BAST, LPJ)",
+      "Monitoring & Evaluasi",
+      "Koordinasi Stakeholder",
+      "Pengarsipan Digital"
+    ],
+    "softSkills": [
+      "Organisasi & Kerapian Dokumen",
+      "Komunikasi Stakeholder",
+      "Manajemen Waktu",
+      "Kerja Sama Lintas Pihak"
+    ],
+    "role": "Sekretaris Program: menyusun paket administrasi dan pertanggungjawaban lintas 4 fase, mengoordinasikan perizinan dan pelaksana acara, serta memantau progres dokumen melalui 2 tracker Excel.",
+    "links": [],
+    "concept": {
+      "latarBelakang": "Program CSR lintas desa melibatkan banyak pihak dan tahapan administrasi sehingga membutuhkan sistem dokumentasi serta pemantauan progres yang rapi agar setiap fase berjalan tepat waktu.",
+      "tujuan": "Memastikan kelengkapan dokumen pertanggungjawaban dari perencanaan hingga pelaporan akhir, serta menjaga kelancaran koordinasi antara tim pelaksana, perangkat desa, dan mitra korporasi.",
+      "pendekatan": "Menyusun paket dokumen terstandar di 4 fase program (ToR, daftar presensi, BAST aset & PMT, laporan kemajuan, hingga LPJ), menjadwalkan koordinasi perizinan dan pelaksanaan bersama 8 narasumber/kader, serta memantau status setiap deliverable menggunakan 2 tracker Excel.",
+      "wawasanUtama": [
+        "Mengelola administrasi program CSR berdurasi 2 bulan di 3 desa binaan dengan 30 petani kompos dan 100 peserta edukasi stunting.",
+        "Mengoordinasikan 8 narasumber/kader (1 pemateri, 2 ahli gizi, 5 fasilitator), perangkat desa, dan mitra korporasi untuk kelancaran izin dan acara.",
+        "Menyusun paket administrasi dan pertanggungjawaban lintas 4 fase: ToR, presensi, BAST aset & PMT, laporan kemajuan, hingga LPJ.",
+        "Mengoperasikan 2 tracker Excel untuk memantau kelengkapan dokumen dan progres pekerjaan agar seluruh target selesai sesuai jadwal."
+      ],
+      "hasil": "Seluruh dokumen administrasi, bukti serah terima, dan laporan pertanggungjawaban tersusun rapi dan mudah ditelusuri pada setiap fase pelaksanaan program.",
+      "pembelajaran": "Tracker yang sederhana namun disiplin diperbarui menjadi kunci agar koordinasi banyak stakeholder dan kelengkapan dokumen LPJ tetap terkendali hingga akhir program."
+    }
+  },
+  {
     "id": "dashboard-analisis-saham-bbni",
     "slug": "dashboard-analisis-saham-bbni",
     "title": "Dashboard Analisis Saham BBNI (Bank Negara Indonesia)",
     "subtitle": "Eksplorasi Pergerakan Harga Historis, Analisis Teknikal, dan Dashboard Interaktif Menggunakan Microsoft Excel",
     "category": "Data Analyst",
-    "featured": true,
+    "filterCategory": "Data Analytics",
+    "featured": false,
     "thumbnail": "portfolio/saham-bbni.png",
     "gallery": [
       "portfolio/saham-bbni.png"
@@ -60,7 +152,8 @@
     "title": "Coffee Sales Analysis: Analisis Penjualan Kopi Menggunakan Microsoft Excel",
     "subtitle": "Eksplorasi Data Penjualan, Pembuatan Dashboard Interaktif, dan Analisis Performa Produk Kopi",
     "category": "Data Analyst",
-    "featured": true,
+    "filterCategory": "Data Analytics",
+    "featured": false,
     "thumbnail": "portfolio/coffee-analysis.png",
     "gallery": [
       "portfolio/coffee-analysis.png"
@@ -114,6 +207,7 @@
     "title": "Analisis dan Proyeksi Tren Anak Putus Sekolah di Kota Bandar Lampung (2021–2024)",
     "subtitle": "Rekonsiliasi Data, Analisis Per Wilayah dan Jenjang, serta Proyeksi Indikatif 2025",
     "category": "Data Analyst",
+    "filterCategory": "Data Analytics",
     "featured": true,
     "thumbnail": "portfolio/dropout-analysis-169.svg",
     "gallery": [
@@ -174,6 +268,7 @@
     "title": "Analisis Pola Penyewaan Sepeda (Bike Sharing Analysis)",
     "subtitle": "Eksplorasi Faktor Musiman, Pengaruh Cuaca, dan Tren Waktu Penyewaan Sepeda Menggunakan Python",
     "category": "Data Analyst",
+    "filterCategory": "Data Analytics",
     "featured": false,
     "thumbnail": "portfolio/bike-sharing-analysis-169.svg",
     "gallery": [
@@ -228,6 +323,7 @@
     "title": "AR CPB Rupiah (Augmented Reality – Cinta, Bangga, Paham Rupiah)",
     "subtitle": "Pengembangan Aplikasi Mobile Augmented Reality untuk Edukasi Karakteristik dan Kampanye Rupiah",
     "category": "AR Developer",
+    "filterCategory": "Data Analytics",
     "featured": false,
     "thumbnail": "portfolio/ar-rupiah-169.png",
     "gallery": [
@@ -276,7 +372,8 @@
     "title": "Analisis & Prediksi TPK dan TPTT Hotel di Provinsi Lampung",
     "subtitle": "Eksplorasi Tren Okupansi, Perbandingan Hotel Berbintang dan Non-Bintang, serta Peramalan Fuzzy Time Series Chen",
     "category": "Data Analyst",
-    "featured": true,
+    "filterCategory": "Data Analytics",
+    "featured": false,
     "thumbnail": "portfolio/data-analyst.jpg",
     "gallery": [
       "portfolio/data-analyst.jpg"
@@ -340,6 +437,7 @@
     "title": "Klasifikasi Gambar Lingkungan dengan CNN",
     "subtitle": "Pra-pemrosesan Citra, Augmentasi Data, Pelatihan CNN, dan Evaluasi Model dengan TensorFlow & Keras",
     "category": "Deep Learning",
+    "filterCategory": "Data Analytics",
     "featured": false,
     "thumbnail": "portfolio/image-classification-169.svg",
     "gallery": [
@@ -392,6 +490,7 @@
     "title": "SentiPlay - Analisis Sentimen Ulasan Gojek",
     "subtitle": "Implementasi Machine Learning dan Deep Learning untuk Klasifikasi Sentimen Ulasan Aplikasi",
     "category": "Deep Learning",
+    "filterCategory": "Data Analytics",
     "featured": false,
     "thumbnail": "portfolio/sentiment-analysis-169.svg",
     "gallery": [
@@ -445,6 +544,7 @@
     "title": "Analisis dan Prediksi Penjualan Mobil dengan Fuzzy Time Series",
     "subtitle": "Pesta Data Nasional (PEDAS) 2025 · APTIKOM · Bronze Award Babak Penyisihan",
     "category": "Data Analyst",
+    "filterCategory": "Data Analytics",
     "featured": false,
     "thumbnail": "portfolio/car-sales-forecast-169.svg",
     "gallery": [
@@ -498,7 +598,8 @@
     "title": "BeauScan: Pemindai Bahan Skincare Otomatis",
     "subtitle": "Aplikasi Mobile Berbasis OCR dan Deep Learning NLP · Capstone Bangkit Academy 2024",
     "category": "Machine Learning",
-    "featured": true,
+    "filterCategory": "Data Analytics",
+    "featured": false,
     "thumbnail": "portfolio/beauscan-169.svg",
     "gallery": [
       "portfolio/beauscan-169.svg"
@@ -565,6 +666,7 @@
     "title": "Sistem Deteksi Kemiripan Judul Skripsi",
     "subtitle": "Studi Komparatif TF-IDF, Word2Vec, dan S-BERT menggunakan Cosine Similarity",
     "category": "NLP",
+    "filterCategory": "Data Analytics",
     "featured": false,
     "thumbnail": "portfolio/similarity-skripsi.png",
     "gallery": [

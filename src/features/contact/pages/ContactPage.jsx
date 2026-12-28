@@ -5,7 +5,7 @@ export default function ContactPage() {
   usePageMeta({
     title: 'Kontak | Portofolio Dian Fatonah',
     description:
-      'Hubungi Dian Fatonah untuk kolaborasi data analytics, analisis data, dashboard, visualisasi, dan machine learning.',
+      'Hubungi Dian Fatonah untuk peluang di bidang Data Analytics, operasional, dashboard & pelaporan, serta administrasi dan program CSR.',
   });
 
   return <Contact />;

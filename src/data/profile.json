@@ -1,57 +1,46 @@
 {
   "name": "Dian Fatonah",
-  "title": "Data Analyst | Data Analytics, Data Science & Machine Learning",
-  "bio": "Lulusan S1 Teknik Informatika Universitas Lampung dengan IPK 3,82 yang berfokus pada analisis data. Berpengalaman dalam data cleaning, analisis eksploratif, statistik, visualisasi, dashboard, dan forecasting. Terampil menggunakan Python, SQL, Microsoft Excel, dan Looker Studio untuk mengolah data menjadi insight yang mendukung pengambilan keputusan. Memiliki pengalaman pendukung di bidang machine learning, NLP, OCR, administrasi data, serta produksi konten kreatif.",
+  "title": "Data Analyst | Operations & Program Administration | Reporting & Dashboard",
+  "bio": "Lulusan S1 Teknik Informatika, Fakultas Teknik, Universitas Lampung (IPK 3,82) dengan fokus pada Data Analytics serta Administrasi Operasional & Program. Berpengalaman dalam analisis data produksi dan biaya di industri perkebunan (PT Great Giant Pineapple), pengelolaan administrasi dan koordinasi stakeholder program pemberdayaan masyarakat/CSR (Program RATU SIGER bersama PT Raharja Energi Cepu Tbk), validasi data dan pelaporan di BPS Provinsi Lampung, serta tata kelola kesekretariatan organisasi. Terampil menggunakan Microsoft Excel, Microsoft Office, SQL, Python, dan Looker Studio, dengan desain grafis, video editing, dan pengelolaan media sosial sebagai keahlian pendukung komunikasi dan dokumentasi visual.",
 
   "hero": {
-    "eyebrow": "Data Analyst · Data Science · Artificial Intelligence · Administrator · Video Editor",
-    "heading": "Mengolah data menjadi insight yang jelas dan mendukung keputusan.",
-    "summary": "Saya lulusan Teknik Informatika Universitas Lampung dengan pengalaman dalam data cleaning, analisis eksploratif, visualisasi, dashboard, dan forecasting. Saya menggunakan Python, SQL, Excel, dan Looker Studio untuk menemukan pola serta menyampaikan hasil analisis. Machine learning dan AI menjadi keahlian pendukung, dilengkapi pengalaman di administrasi data dan konten kreatif.",
+    "eyebrow": "Data Analyst · Operations & Program Administration · Reporting & Dashboard",
+    "heading": "Mengolah data operasional dan administrasi program menjadi laporan, dashboard, serta rekomendasi yang jelas untuk pengambilan keputusan.",
+    "summary": "Lulusan S1 Teknik Informatika Universitas Lampung (IPK 3,82) dengan pengalaman dalam analisis data operasional, monitoring KPI & biaya, serta administrasi program CSR. Terbiasa menggunakan Microsoft Excel, SQL, Python, dan Looker Studio untuk menyusun laporan manajemen, memantau progres kegiatan, dan berkolaborasi lintas divisi maupun stakeholder eksternal.",
     "focus": [
-      "Data Analyst",
-      "Data Cleaning & EDA",
-      "Python & SQL",
+      "Data Analysis & KPI",
       "Excel & Dashboard",
-      "Data Visualization",
-      "Forecasting",
-      "Machine Learning"
+      "SQL & Looker Studio",
+      "Monitoring & Evaluasi",
+      "Administrasi & CSR",
+      "Koordinasi Stakeholder"
     ],
-    "imageCaption": "Berfokus pada analisis data, visualisasi, dashboard, dan penyampaian insight untuk mendukung keputusan."
+    "imageCaption": "Berfokus pada analisis data operasional, dashboard & pelaporan, serta administrasi dan koordinasi program."
   },
 
   "about": {
-    "summary": "Saya lulusan S1 Teknik Informatika, Fakultas Teknik, Universitas Lampung, dengan IPK 3,82 dan fokus karier pada Data Analytics. Pengalaman saya meliputi magang di Divisi Distribusi BPS Provinsi Lampung, verifikasi dan pengolahan data, pembuatan dashboard, serta berbagai proyek analisis dan forecasting. Saya juga mempelajari machine learning, NLP, dan OCR sebagai keahlian pendukung. Di luar fokus data, saya memiliki pengalaman di administrasi organisasi, pengelolaan konten media sosial, video editing, dan Wedding Content Creator.",
-    "headline": "Mengubah data menjadi insight yang membantu pengambilan keputusan.",
-    "detail": "Saya terbiasa bekerja sistematis mulai dari memahami konteks dan kualitas data, melakukan pembersihan dan eksplorasi, menganalisis pola, hingga menyajikan temuan melalui visualisasi, dashboard, dan laporan. Saya menggunakan Python, SQL, Microsoft Excel, dan Looker Studio, serta menerapkan forecasting dan machine learning sesuai kebutuhan analisis. Ketelitian, pemikiran kritis, komunikasi, dan kemauan belajar menjadi bagian penting dari cara saya bekerja.",
-    "developmentDirection": "Saya ingin berkarier terutama sebagai Data Analyst atau di bidang Data Analytics dan Business Intelligence, dengan minat lanjutan pada Data Science dan forecasting. Pengalaman machine learning, NLP, dan OCR menjadi kompetensi pendukung. Saya terbuka untuk berkolaborasi dan mengembangkan analisis yang menghasilkan insight serta rekomendasi yang berguna."
+    "summary": "Lulusan S1 Teknik Informatika, Fakultas Teknik, Universitas Lampung (IPK 3,82) yang menggabungkan ketelitian analisis data operasional dengan kerapian administrasi dan pengelolaan program.",
+    "headline": "Menjembatani analisis data operasional dan tata kelola administrasi program untuk keputusan yang tepat.",
+    "detail": "Pengalaman saya mencakup analisis data produksi dan biaya di industri perkebunan (PT Great Giant Pineapple), administrasi serta koordinasi stakeholder pada program pemberdayaan masyarakat/CSR (Program RATU SIGER bersama PT Raharja Energi Cepu Tbk), validasi data dan pelaporan di instansi pemerintah (BPS Provinsi Lampung), hingga kesekretariatan organisasi. Saya bekerja melalui alur yang sistematis: memahami konteks dan kepatuhan proses, memastikan validasi serta kerapian data dan dokumen, melakukan analisis maupun monitoring progres, lalu menyajikannya menjadi laporan manajemen, dashboard, atau LPJ yang rapi untuk pimpinan. Desain grafis, video editing, dan pengelolaan media sosial menjadi keahlian pendukung komunikasi serta dokumentasi visual.",
+    "developmentDirection": "Saya terbuka untuk berkarier sebagai Data Analyst (analisis data operasional, KPI & target, dashboard, identifikasi inefisiensi, dan pelaporan manajemen) maupun General Affair Clerk / CSR (administrasi & tata kelola dokumen program, pemberdayaan masyarakat, koordinasi stakeholder internal & eksternal, serta monitoring & evaluasi). Kemampuan pemrograman, AI/NLP, dan dokumentasi visual menjadi nilai tambah dalam mendukung kolaborasi lintas tim."
   },
 
   "specialization": [
-    "Data Analysis",
-    "Data Cleaning",
-    "Exploratory Data Analysis",
-    "Data Visualization",
-    "Basic Statistics",
-    "Forecasting",
-    "Data Analytics",
-    "Business Intelligence",
-    "Machine Learning (pendukung)",
-    "Artificial Intelligence (pendukung)",
-    "Natural Language Processing (NLP)",
-    "Optical Character Recognition (OCR)",
-    "Python",
-    "SQL & Database",
-    "Microsoft Excel",
-    "Looker Studio",
-    "Streamlit",
-    "Wedding Content Creator",
-    "Video Editing",
-    "Social Media Content Creation",
-    "Content Planning",
-    "Visual Content Production",
-    "Data Administration",
-    "Data Verification",
-    "Reporting & Documentation"
+    "Analisis Data Operasional & KPI",
+    "Data Cleaning & Validasi Data",
+    "Analisis Biaya & Efisiensi",
+    "Dashboard & Pelaporan Manajemen",
+    "Monitoring & Evaluasi (M&E)",
+    "Administrasi & Tata Kelola Dokumen (ToR, BAST, LPJ)",
+    "Program Pemberdayaan Masyarakat / CSR",
+    "Koordinasi Stakeholder Internal & Eksternal",
+    "Pengarsipan & Tracker Progres Kegiatan",
+    "Microsoft Excel (Pivot Table, Formula, Tracker)",
+    "Microsoft Office (Word & PowerPoint) & Google Sheets",
+    "SQL & Looker Studio",
+    "Python & Forecasting",
+    "Machine Learning, NLP & OCR (Pendukung)",
+    "Desain Grafis, Video Editing & Media Sosial (Pendukung)"
   ],
 
   "education": [
@@ -66,32 +55,35 @@
 
   "experience": [
     {
+      "role": "Data Analyst & Project Improve Intern — Maganghub Kemenaker",
+      "organization": "Dept. Land Optimization | PT Great Giant Pineapple (GGP)",
+      "period": "16 November 2026 - Sekarang",
+      "category": "Agribusiness Data & Reporting",
+      "highlights": [
+        "Mengumpulkan, memvalidasi, dan membersihkan data produksi Taiwan Grass (672 baris data di 73 blok lahan) untuk analisis produktivitas berdasarkan luas lahan.",
+        "Menganalisis biaya produksi serta membandingkan realisasi produksi dan biaya terhadap target guna mengidentifikasi tren, kendala, dan potensi ketidakefisienan.",
+        "Membangun dashboard monitoring interaktif serta menyusun laporan mingguan, rekomendasi berbasis data, dan alur penyusunan presentasi PowerPoint berbasis AI untuk mempercepat pelaporan manajemen.",
+        "Mendukung pengembangan sistem perencanaan dan monitoring lahan serta proyek improvement untuk meningkatkan efisiensi penggunaan lahan dan proses produksi."
+      ]
+    },
+    {
+      "role": "Sekretaris - Program CSR RATU SIGER",
+      "organization": "Komunitas Potensial.id x PT Raharja Energi Cepu Tbk",
+      "period": "November 2026 - Sekarang",
+      "category": "CSR & Administration",
+      "highlights": [
+        "Mengelola program CSR berdurasi 2 bulan di 3 desa binaan dengan jumlah 30 petani kompos & 100 peserta edukasi stunting.",
+        "Mengoordinasikan 8 narasumber/kader (1 pemateri, 2 ahli gizi, 5 fasilitator), perangkat desa, dan mitra korporasi untuk kelancaran izin dan pelaksanaan acara.",
+        "Menyusun paket administrasi dan pertanggungjawaban lintas 4 fase program (ToR, presensi, BAST aset & PMT, laporan kemajuan, hingga LPJ).",
+        "Memantau progres dokumen dan pekerjaan menggunakan 2 tracker Excel agar seluruh target selesai tepat waktu."
+      ]
+    },
+    {
       "role": "Intern - Divisi Distribusi (Data dan Analisis)",
       "organization": "BPS Provinsi Lampung",
       "period": "23 Juni - 1 Agustus 2025",
       "category": "Data Analysis & Administration",
       "description": "Menangani entri dan verifikasi data survei distribusi untuk mendukung akurasi pelaporan statistik. Melakukan data cleaning dan penyusunan raw data, mengumpulkan data publikasi, mengolah rekap laporan menggunakan Microsoft Excel, serta membangun dashboard interaktif menggunakan Looker Studio."
-    },
-    {
-      "role": "Data Analyst",
-      "organization": "Proyek Mandiri dan Akademik",
-      "period": "2023 - 2026",
-      "category": "Data Analysis & Data Science",
-      "description": "Mengerjakan berbagai proyek analisis data, meliputi dashboard prediksi jumlah anak putus sekolah di Kota Bandar Lampung berdasarkan jenjang pendidikan dan jenis kelamin, analisis dan forecasting Tingkat Penghunian Kamar hotel di Provinsi Lampung periode 2022-2025, eksplorasi pola penggunaan bike sharing berdasarkan waktu dan cuaca, serta analisis tren penjualan mobil periode 2021-2025 menggunakan Python."
-    },
-    {
-      "role": "Machine Learning Cohort - MSIB Batch 7",
-      "organization": "Bangkit Academy (Google, GoTo, Traveloka)",
-      "period": "Agustus - Desember 2024",
-      "category": "Machine Learning & AI",
-      "description": "Berkolaborasi dalam tim lintas disiplin untuk mengembangkan BeauScan, aplikasi berbasis Optical Character Recognition (OCR) dan Natural Language Processing (NLP) untuk menganalisis kandungan skincare dan kecocokannya dengan jenis kulit pengguna. Tim terpilih sebagai salah satu dari Top 50 tim Capstone Project Bangkit Academy."
-    },
-    {
-      "role": "Social Media Specialist",
-      "organization": "Freelance - by.dpl",
-      "period": "Mei - Juni 2025",
-      "category": "Creative Content & Marketing",
-      "description": "Merancang dan menjalankan strategi konten mingguan untuk Instagram, meliputi Reels, Feed, dan Story. Menganalisis performa konten setiap minggu dan menyusun rekomendasi perbaikan untuk strategi konten berikutnya."
     },
     {
       "role": "Wakil Sekretaris Jenderal",
@@ -115,6 +107,27 @@
       "description": "Menyusun dan mengevaluasi laporan perkembangan program kerja divisi serta memberikan rekomendasi perbaikan untuk pelaksanaan program kerja pada periode berikutnya."
     },
     {
+      "role": "Machine Learning Cohort - MSIB Batch 7",
+      "organization": "Bangkit Academy (Google, GoTo, Traveloka)",
+      "period": "Agustus - Desember 2024",
+      "category": "Machine Learning & AI",
+      "description": "Berkolaborasi dalam tim lintas disiplin untuk mengembangkan BeauScan, aplikasi berbasis Optical Character Recognition (OCR) dan Natural Language Processing (NLP) untuk menganalisis kandungan skincare dan kecocokannya dengan jenis kulit pengguna. Tim terpilih sebagai salah satu dari Top 50 tim Capstone Project Bangkit Academy."
+    },
+    {
+      "role": "Data Analyst",
+      "organization": "Proyek Mandiri dan Akademik",
+      "period": "2023 - 2026",
+      "category": "Data Analysis & Data Science",
+      "description": "Mengerjakan berbagai proyek analisis data, meliputi dashboard prediksi jumlah anak putus sekolah di Kota Bandar Lampung berdasarkan jenjang pendidikan dan jenis kelamin, analisis dan forecasting Tingkat Penghunian Kamar hotel di Provinsi Lampung periode 2022-2025, eksplorasi pola penggunaan bike sharing berdasarkan waktu dan cuaca, serta analisis tren penjualan mobil periode 2021-2025 menggunakan Python."
+    },
+    {
+      "role": "Social Media Specialist",
+      "organization": "Freelance - by.dpl",
+      "period": "Mei - Juni 2025",
+      "category": "Creative Content & Marketing",
+      "description": "Merancang dan menjalankan strategi konten mingguan untuk Instagram, meliputi Reels, Feed, dan Story. Menganalisis performa konten setiap minggu dan menyusun rekomendasi perbaikan untuk strategi konten berikutnya."
+    },
+    {
       "role": "Anggota Divisi Scientific Mentoring",
       "organization": "Pondok Inspirasi - Regional Sumatera",
       "period": "2023",
@@ -125,11 +138,12 @@
 
   "skills": {
     "dataAnalysis": [
-      "Data Analysis",
-      "Data Cleaning",
+      "Data Cleaning & Validation",
+      "KPI & Cost Analysis",
+      "Dashboard (Looker Studio)",
+      "Management Reporting",
+      "Statistik Dasar",
       "Exploratory Data Analysis",
-      "Data Visualization",
-      "Basic Statistics",
       "Forecasting"
     ],
     "machineLearningAndAI": [
@@ -139,29 +153,29 @@
       "TensorFlow"
     ],
     "programmingAndTools": [
-      "Python",
-      "SQL",
-      "Microsoft Excel",
-      "Looker Studio",
-      "Streamlit",
+      "Microsoft Excel (Pivot Table, Formula, Tracker)",
+      "Microsoft Office (Word, PowerPoint)",
       "Google Sheets",
-      "Microsoft Office"
+      "SQL",
+      "Python",
+      "Looker Studio",
+      "Streamlit"
     ],
     "administration": [
-      "Data Entry",
-      "Data Verification",
-      "Data Processing",
-      "Report Recapitulation",
-      "Document Archiving",
-      "Documentation",
-      "Administrative Operations"
+      "Koordinasi Stakeholder",
+      "Pemberdayaan Masyarakat / CSR",
+      "Penyusunan Dokumen (ToR, BAST, LPJ)",
+      "Monitoring & Evaluasi",
+      "Pengarsipan & Tata Kelola Dokumen",
+      "Data Entry & Verifikasi Data",
+      "Rekapitulasi Laporan"
     ],
     "creativeAndContent": [
-      "Wedding Content Creator",
+      "Presentasi Manajemen",
+      "Dokumentasi Kegiatan & Konten Visual",
       "Video Editing",
       "Social Media Content Creation",
-      "Content Planning",
-      "Visual Content Production",
+      "Wedding Content Creator",
       "Canva",
       "CapCut"
     ],

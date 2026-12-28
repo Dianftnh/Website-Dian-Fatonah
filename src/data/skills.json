@@ -1,27 +1,44 @@
 [
   {
-    "id": "data-analytics",
-    "title": "Data Analytics",
-    "items": ["Data Cleaning & EDA", "Statistik & Insight", "Data Visualization", "Dashboard & Reporting"]
+    "id": "data-analytics-reporting",
+    "title": "Data Analytics & Reporting",
+    "items": [
+      "Data Cleaning & Validation",
+      "KPI & Cost Analysis",
+      "Dashboard (Looker Studio)",
+      "Management Reporting",
+      "Statistik Dasar"
+    ]
   },
   {
-    "id": "data-science",
-    "title": "Data Science",
-    "items": ["Python & SQL", "Forecasting", "Pandas & Scikit-learn", "Excel & Looker Studio"]
+    "id": "administrasi-program-csr",
+    "title": "Administrasi & Program CSR",
+    "items": [
+      "Koordinasi Stakeholder",
+      "Pemberdayaan Masyarakat",
+      "Penyusunan Dokumen (ToR, BAST, LPJ)",
+      "Monitoring & Evaluasi",
+      "Pengarsipan & Tata Kelola Dokumen"
+    ]
   },
   {
-    "id": "machine-learning",
-    "title": "Machine Learning & AI",
-    "items": ["Machine Learning", "NLP & OCR", "Computer Vision", "Model Evaluation"]
+    "id": "tools-teknologi",
+    "title": "Tools & Teknologi",
+    "items": [
+      "Microsoft Excel (Pivot Table, Formula, Tracker)",
+      "Microsoft Office (Word, PowerPoint)",
+      "Google Sheets",
+      "SQL",
+      "Python"
+    ]
   },
   {
-    "id": "desain",
-    "title": "Desain Grafis",
-    "items": ["Brand Identity", "UI Design", "Konten Visual"]
-  },
-  {
-    "id": "video",
-    "title": "Video Editing",
-    "items": ["Storytelling", "Konten Reels", "Short-form Video"]
+    "id": "ai-komunikasi-visual",
+    "title": "AI & Komunikasi Visual",
+    "items": [
+      "Machine Learning / NLP / OCR",
+      "Presentasi Manajemen",
+      "Dokumentasi Kegiatan & Konten Visual"
+    ]
   }
 ]

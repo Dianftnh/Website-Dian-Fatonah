@@ -17,8 +17,8 @@ export function ExperienceSection() {
             Pengalaman profesional, proyek, dan organisasi
           </h2>
           <p className="mt-4 text-base text-text-secondary">
-            Perjalanan saya dalam bidang analisis data, kecerdasan buatan,
-            pengelolaan konten, dan administrasi.
+            Perjalanan saya dalam bidang analisis data operasional, administrasi &amp; program CSR,
+            kecerdasan buatan, dan pengelolaan organisasi.
           </p>
         </div>
 
@@ -44,9 +44,17 @@ export function ExperienceSection() {
                 {experience.period}
               </p>
 
-              <p className="mt-4 text-sm leading-6 text-text-secondary">
-                {experience.description}
-              </p>
+              {Array.isArray(experience.highlights) && experience.highlights.length > 0 ? (
+                <ul className="mt-4 list-disc space-y-2 pl-5 text-sm leading-6 text-text-secondary">
+                  {experience.highlights.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              ) : (
+                <p className="mt-4 text-sm leading-6 text-text-secondary">
+                  {experience.description}
+                </p>
+              )}
             </article>
           ))}
         </div>

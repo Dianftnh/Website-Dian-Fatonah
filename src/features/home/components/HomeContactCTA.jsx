@@ -6,9 +6,9 @@ export function HomeContactCTA() {
       <div className="container mx-auto px-6">
         <div className="rounded-3xl border border-primary/10 bg-gradient-to-br from-soft-surface via-white to-primary-soft/50 p-8 shadow-sm md:p-10">
           <p className="text-sm font-semibold uppercase tracking-[0.18em] text-primary">Kolaborasi</p>
-          <h2 className="mt-3 text-3xl font-semibold text-text-primary">Terbuka untuk proyek data, AI, dan konten kreatif</h2>
+          <h2 className="mt-3 text-3xl font-semibold text-text-primary">Terbuka untuk peluang di bidang Data Analytics, Operasional, dan Administrasi Program</h2>
           <p className="mt-3 max-w-2xl text-text-secondary">
-            Jika Anda membutuhkan partner yang memahami sisi teknis sekaligus komunikasi visual, saya siap berdiskusi lebih lanjut.
+            Siap berkontribusi dalam pengolahan data, pelaporan manajemen, monitoring KPI, maupun koordinasi dan administrasi program secara rapi dan berbasis bukti.
           </p>
           <div className="mt-6">
             <Link

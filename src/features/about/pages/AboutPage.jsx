@@ -10,7 +10,7 @@ export default function AboutPage() {
   usePageMeta({
     title: 'Tentang | Portofolio Dian Fatonah',
     description:
-      'Profil Dian Fatonah: Data Analyst dengan pengalaman data cleaning, analisis, visualisasi, dashboard, forecasting, serta machine learning.',
+      'Profil Dian Fatonah: lulusan S1 Teknik Informatika Universitas Lampung dengan pengalaman analisis data operasional, dashboard & pelaporan, serta administrasi program CSR.',
   });
 
   return (
